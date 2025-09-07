@@ -1,0 +1,8 @@
+- [x] Add more details to the overview page
+- [x] Create separate HTML page for Python with detailed information
+- [x] Create separate HTML page for JavaScript with detailed information
+- [x] Create separate HTML page for Java with detailed information
+- [x] Create separate HTML page for C with detailed information
+- [x] Create separate HTML page for C++ with detailed information
+- [x] Update main page cards to link to individual pages
+- [ ] Test navigation between pages
